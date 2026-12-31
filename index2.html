@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Evans Web Craft - We Build Websites That Bring Customers</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Inter,Arial,sans-serif}
+body{background:#fff;color:#0f2040;line-height:1.6}
+a{text-decoration:none}
+.topbar{background:#0b1e3f;color:#fff;padding:12px 5%;display:flex;justify-content:space-between;align-items:center;font-size:14px;flex-wrap:wrap;gap:10px}
+.topbar a{color:#fff;font-weight:700}
+nav{padding:18px 5%;display:flex;justify-content:space-between;align-items:center;background:#fff;position:sticky;top:0;z-index:10;box-shadow:0 2px 10px rgba(0,0,0,.05)}
+.logo{font-size:24px;font-weight:900;color:#0b1e3f}.logo span{color:#2563eb}
+nav ul{display:flex;list-style:none;gap:28px;font-weight:600}nav ul a{color:#0f2040}
+.nav-btn{background:#2563eb;color:#fff!important;padding:10px 18px;border-radius:999px}
+.insta-btn{background:#E1306C;color:#fff!important;padding:10px 18px;border-radius:999px;font-weight:700}
+.hero{background:#0b1e3f;color:#fff;padding:48px 5% 50px;text-align:center}
+.badge{background:#1e3a8a;padding:7px 14px;border-radius:999px;font-size:13px;display:inline-block;margin-bottom:12px}
+.hero h1{font-size:48px;line-height:1.15;font-weight:900;min-height:110px;margin-bottom:6px}
+.hero h1 span{color:#60a5fa}
+.typing-cursor{display:inline-block;width:3px;background:#60a5fa;animation:blink .8s infinite}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:0}}
+.hero p{margin:6px auto 22px;color:#cbd5e1;font-size:18px;max-width:650px}
+.btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
+.btn-primary{background:#2563eb;color:#fff;padding:14px 26px;border-radius:999px;font-weight:700}
+.btn-ghost{border:1px solid #fff;color:#fff;padding:14px 26px;border-radius:999px;font-weight:700}
+.btn-insta{background:#E1306C;color:#fff;padding:14px 26px;border-radius:999px;font-weight:700}
+.section{padding:60px 5%}
+.section h2{text-align:center;font-size:34px;color:#0b1e3f}
+.section>p{text-align:center;color:#64748b;max-width:650px;margin:10px auto 36px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.card{border:1px solid #e2e8f0;border-radius:16px;padding:24px}
+.card h3{margin:10px 0 8px}.card p{color:#64748b;font-size:15px}
+.icon{width:48px;height:48px;border-radius:12px;background:#eff6ff;display:flex;align-items:center;justify-content:center;font-size:22px}
+/* PORTFOLIO - REAL PAGE INSIDE LAPTOP + PHONE */
+.portfolio{background:#f8fafc}
+.work-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.work{border-radius:16px;overflow:hidden;background:#fff;border:1px solid #e2e8f0;padding:16px}
+.mock-wrap{display:flex;gap:10px;align-items:flex-end;justify-content:center;background:#f1f5f9;border-radius:12px;padding:14px 12px 10px}
+.laptop{flex:1;background:#fff;border:3px solid #0f172a;border-radius:10px 10px 4px 4px;overflow:hidden;box-shadow:0 6px 16px rgba(0,0,0,.12)}
+.laptop-hero{height:78px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:8px}
+.laptop-hero b{color:#fff;font-size:13px;text-shadow:0 1px 4px #000;background:rgba(0,0,0,.45);padding:3px 7px;border-radius:6px}
+.laptop-items{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px;padding:8px}
+.item img{width:100%;height:52px;object-fit:cover;border-radius:6px}
+.item b{font-size:9px;display:block}.item span{font-size:9px;color:#2563eb;font-weight:800}.item small{font-size:8px;color:#64748b;display:block}
+.laptop-base{height:8px;background:#0f172a}
+.phone{width:68px;background:#fff;border:3px solid #0f172a;border-radius:14px;overflow:hidden;flex-shrink:0}
+.phone-hero{height:55px;background-size:cover;background-position:center}
+.phone-items{padding:6px}
+.phone-items img{width:100%;height:34px;object-fit:cover;border-radius:5px}
+.phone-items b{font-size:9px}.phone-items span{font-size:9px;color:#2563eb;font-weight:800}
+.phone-btn{display:block;background:#22c55e;color:#fff;font-size:8px;text-align:center;padding:4px;border-radius:999px;margin-top:4px}
+.work-body{padding:14px 4px 4px}.work-body h3{font-size:17px}.work-body p{font-size:13px;color:#64748b}.work-body span{font-size:12px;background:#eff6ff;color:#1e40af;padding:4px 10px;border-radius:999px;font-weight:700}
+.price-card{border:1px solid #e2e8f0;border-radius:18px;padding:28px;position:relative}
+.price-card.featured{background:#0b1e3f;color:#fff}
+.price-card.featured p,.price-card.featured li{color:#cbd5e1}.price-card.featured h3{color:#fff}
+.price{font-size:42px;font-weight:900;margin:12px 0}.price small{font-size:16px}
+.price-card ul{list-style:none;margin:18px 0}.price-card li{padding:8px 0;border-bottom:1px solid #f1f5f9;font-size:15px}
+.price-btn{display:block;text-align:center;padding:13px;border-radius:999px;font-weight:700;margin-top:18px;background:#0b1e3f;color:#fff}.featured .price-btn{background:#2563eb}
+.tag{position:absolute;top:-13px;left:50%;transform:translateX(-50%);background:#2563eb;color:#fff;padding:5px 14px;border-radius:999px;font-size:12px;font-weight:700}
+.cta{background:#0b1e3f;color:#fff;padding:50px 5%;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-radius:18px;margin:0 5% 60px}
+.cta a{background:#fff;color:#0b1e3f;padding:14px 24px;border-radius:999px;font-weight:800}
+.contact-box{text-align:center;padding:0 5% 50px}.contact-box a{display:inline-block;margin:6px;padding:12px 20px;border-radius:999px;font-weight:700;border:1px solid #e2e8f0;color:#0b1e3f}.contact-box a.insta-pink{background:#E1306C;color:#fff;border-color:#E1306C}
+footer{padding:30px 5%;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px;color:#64748b;font-size:14px;border-top:1px solid #e2e8f0}footer b{color:#0b1e3f}
+@media(max-width:768px){.hero h1{font-size:32px;min-height:140px}.cards,.work-grid{grid-template-columns:1fr}nav ul{display:none}}
+</style>
+</head>
+<body>
+
+<div class="topbar"><div><b>EVANS WEB CRAFT</b> &nbsp; <span>Web Design for UK Businesses</span></div><div>Call: <a href="tel:+23409012167631">+234 09012167631</a> | <a href="https://instagram.com/evans_web_design" target="_blank">@evans_web_design</a></div></div>
+<nav><div class="logo">Evans <span>Web Craft</span></div><ul><li><a href="#services">Services</a></li><li><a href="#work">Our Work</a></li><li><a href="#pricing">Pricing</a></li><li><a href="#contact">Contact</a></li></ul><div style="display:flex;gap:10px"><a class="insta-btn" href="https://instagram.com/evans_web_design" target="_blank">📸 Instagram</a><a class="nav-btn" href="https://wa.me/2349012167631">Get My Website</a></div></nav>
+
+<section class="hero"><div class="badge">● WEB DESIGN FOR UK BUSINESSES</div><h1><span id="typed-text"></span><span class="typing-cursor">&nbsp;</span></h1><p>Fast, modern websites for restaurants, barbers, mechanics, supermarkets & small businesses. Get your menu online, take WhatsApp bookings, and show up on Google.</p><div class="btns"><a class="btn-primary" href="https://wa.me/2349012167631">Get My Website →</a><a class="btn-insta" href="https://instagram.com/evans_web_design" target="_blank">📸 @evans_web_design</a><a class="btn-ghost" href="#work">View Our Work</a></div></section>
+
+<section class="section" id="services"><h2>Everything Your Business Needs Online</h2><p>We don't build slow, confusing websites. We build simple websites that make customers call, book and buy.</p><div class="cards"><div class="card"><div class="icon">🍽️</div><h3>Restaurant Websites</h3><p>Menu, photos, opening hours and booking button - all in one clean page your customers can find in seconds.</p></div><div class="card"><div class="icon">⚡</div><h3>Fast & Mobile Friendly</h3><p>Your site loads fast on phone. Most customers will find you on mobile, so we build for mobile first.</p></div><div class="card"><div class="icon">📍</div><h3>Google & WhatsApp Ready</h3><p>Google Maps, WhatsApp booking button and call button so customers can reach you in one tap.</p></div></div></section>
+
+<section class="section portfolio" id="work">
+<h2>Demo Previews - See What's Possible</h2>
+<p>Like your sample - real page inside laptop + phone. Photo, name, price under. Your business could be next.</p>
+<div class="work-grid">
+
+<!-- 1 RESTAURANT -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600')"><b>Birmingham Grill House</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300"><b>Beef Burger</b><span>£9.99</span></div><div class="item"><img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=300"><b>Grilled Chicken</b><span>£12.99</span></div><div class="item"><img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=300"><b>Pepperoni Pizza</b><span>£10.99</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200"><b>Burger</b><span>£9.99</span><img src="https://images.unsplash.com/photo-1598103442097-8b74394b95c6?w=200" style="margin-top:5px"><b>Chicken</b><span>£12.99</span><span class="phone-btn">Order Now</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Restaurant Website</h3><p>Menu with food photos + price. Birmingham.</p></div></div>
+
+<!-- 2 BARBER -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=600')"><b>Fade & Co. Barbershop</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=300"><b>Skin Fade</b><span>£20</span></div><div class="item"><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=300"><b>Beard Trim</b><span>£12</span></div><div class="item"><img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?w=300"><b>Kids Cut</b><span>£15</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1599351431202-1e0f0137899a?w=200"><b>Fade</b><span>£20</span><img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?w=200" style="margin-top:5px"><b>Beard</b><span>£12</span><span class="phone-btn">Book Now</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Barbing Salon Website</h3><p>Haircut photos + price. London.</p></div></div>
+
+<!-- 3 MECHANIC -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=600')"><b>Auto Fix Garage</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=300"><b>MOT Test</b><span>£45</span></div><div class="item"><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=300"><b>Full Service</b><span>£99</span></div><div class="item"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=300"><b>Brake Pads</b><span>£60</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1625047509168-a7026f36de04?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1487754180451-c456f719a1fc?w=200"><b>MOT</b><span>£45</span><img src="https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=200" style="margin-top:5px"><b>Service</b><span>£99</span><span class="phone-btn">Book MOT</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Auto Mechanic Website</h3><p>Services with photos + price. Manchester.</p></div></div>
+
+<!-- 4 SUPERMARKET -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=600')"><b>Fresh Mart Supermarket</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=300"><b>Veg Box</b><span>£8.00</span></div><div class="item"><img src="https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9?w=300"><b>Fresh Bread</b><span>£0.90</span></div><div class="item"><img src="https://images.unsplash.com/photo-1550583724-b2692b85b150?w=300"><b>Fresh Milk</b><span>£1.20</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1578916171728-46686eac8d58?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1542838132-92c53300491e?w=200"><b>Veg Box</b><span>£8.00</span><img src="https://images.unsplash.com/photo-1588964895597-cfccd6e2dbf9?w=200" style="margin-top:5px"><b>Bread</b><span>£0.90</span><span class="phone-btn">Order Delivery</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Supermarket Website</h3><p>Products with photos + price. Leeds.</p></div></div>
+
+<!-- 5 DENTAL -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=600')"><b>Smile Dental Clinic</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=300"><b>Check-up</b><span>£29</span></div><div class="item"><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=300"><b>Cleaning</b><span>£49</span></div><div class="item"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=300"><b>Whitening</b><span>£149</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1629909613654-28e377c37b09?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?w=200"><b>Check-up</b><span>£29</span><img src="https://images.unsplash.com/photo-1609840114035-3c981b782dfe?w=200" style="margin-top:5px"><b>Cleaning</b><span>£49</span><span class="phone-btn">Book Now</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Dental Clinic Website</h3><p>Treatments with photos + price. Bristol.</p></div></div>
+
+<!-- 6 BEAUTY -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=600')"><b>Glow Beauty Salon</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=300"><b>Nails</b><span>£25</span></div><div class="item"><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=300"><b>Lashes</b><span>£35</span></div><div class="item"><img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?w=300"><b>Facial</b><span>£40</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1560066984-138dadb4c035?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1604654894610-df63bc536371?w=200"><b>Nails</b><span>£25</span><img src="https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=200" style="margin-top:5px"><b>Lashes</b><span>£35</span><span class="phone-btn">WhatsApp</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Beauty Salon Website</h3><p>Services with photos + price.</p></div></div>
+
+<!-- 7 CLEANING -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=600')"><b>City Clean Co.</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=300"><b>Home Clean</b><span>£45</span></div><div class="item"><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=300"><b>Office Clean</b><span>£80</span></div><div class="item"><img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=300"><b>Deep Clean</b><span>£120</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1581578731548-c64695cc6952?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1585421514738-01798e348b17?w=200"><b>Home</b><span>£45</span><img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=200" style="margin-top:5px"><b>Office</b><span>£80</span><span class="phone-btn">Book Clean</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Cleaning Business Website</h3><p>Services with photos + price.</p></div></div>
+
+<!-- 8 TAKEAWAY -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600')"><b>Pizza & Co. Takeaway</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300"><b>Large Pizza</b><span>£10.99</span></div><div class="item"><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=300"><b>Burger</b><span>£7.99</span></div><div class="item"><img src="https://images.unsplash.com/photo-1529042410759-befb1204b468?w=300"><b>Wings</b><span>£5.99</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1513104890138-7c749659a591?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1513104890138-7c749659a591?w=200"><b>Pizza</b><span>£10.99</span><img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=200" style="margin-top:5px"><b>Burger</b><span>£7.99</span><span class="phone-btn">Order</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Takeaway Website</h3><p>Food photos + price, order button.</p></div></div>
+
+<!-- 9 GYM -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600')"><b>Prime Fitness Gym</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=300"><b>Monthly</b><span>£19.99</span></div><div class="item"><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=300"><b>Yearly</b><span>£179</span></div><div class="item"><img src="https://images.unsplash.com/photo-1541534741688-6078c6bfb5c5?w=300"><b>Day Pass</b><span>£6</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?w=200"><b>Monthly</b><span>£19.99</span><img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=200" style="margin-top:5px"><b>Yearly</b><span>£179</span><span class="phone-btn">Join Now</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Gym / Fitness Website</h3><p>Plans with photos + price.</p></div></div>
+
+<!-- 10 CAR SALES -->
+<div class="work"><div class="mock-wrap">
+<div class="laptop"><div class="laptop-hero" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=600')"><b>Elite Motors</b></div><div class="laptop-items"><div class="item"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=300"><b>BMW 320i</b><span>£12,500</span></div><div class="item"><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=300"><b>Audi A4</b><span>£9,900</span></div><div class="item"><img src="https://images.unsplash.com/photo-1494976388531-d1058494cdd8?w=300"><b>Golf GTI</b><span>£7,500</span></div></div><div class="laptop-base"></div></div>
+<div class="phone"><div class="phone-hero" style="background-image:url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?w=300')"></div><div class="phone-items"><img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?w=200"><b>BMW</b><span>£12,500</span><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?w=200" style="margin-top:5px"><b>Audi</b><span>£9,900</span><span class="phone-btn">Test Drive</span></div></div>
+</div><div class="work-body"><span>DEMO PREVIEW • UK</span><h3>Car Dealer Website</h3><p>Cars with photos + price.</p></div></div>
+
+</div>
+</section>
+
+<section class="section pricing" id="pricing"><h2>Simple Pricing. No Hidden Fees.</h2><p>Pick a package. Pay 50% deposit to start, 50% when your website is live and you are happy.</p><div class="cards"><div class="price-card featured"><div class="tag">MOST POPULAR</div><h3>Starter Website</h3><p>Perfect for restaurants starting online</p><div class="price">From £200</div><ul><li>✔ 1-Page Website</li><li>✔ Menu & Photos</li><li>✔ WhatsApp Booking Button</li><li>✔ Google Maps & Opening Hours</li><li>✔ Mobile Friendly</li><li>✔ Delivery in 3-5 Days</li></ul><a class="price-btn" href="https://wa.me/2349012167631?text=Hi%20Evans,%20I%20want%20the%20Starter%20Website%20from%20%C2%A3200">Start With Starter →</a></div><div class="price-card"><h3>Business Website</h3><p>For growing businesses</p><div class="price">From £350 <small>/ one-time</small></div><ul><li>✔ Up to 5 Pages</li><li>✔ Home, Menu, Gallery, About, Contact</li><li>✔ Google Business Setup</li><li>✔ Contact Form</li><li>✔ Basic SEO</li></ul><a class="price-btn" href="https://wa.me/2349012167631?text=Hi%20Evans,%20I%20want%20the%20Business%20Website%20from%20%C2%A3350">Start With Business →</a></div><div class="price-card"><h3>Premium Website</h3><p>For businesses that want more orders</p><div class="price">From £500 <small>/ one-time</small></div><ul><li>✔ Everything in Business</li><li>✔ Online Ordering Link</li><li>✔ Full SEO for Your City</li><li>✔ Photo Gallery + Reviews Section</li><li>✔ 30 Days Free Support</li></ul><a class="price-btn" href="https://wa.me/2349012167631?text=Hi%20Evans,%20I%20want%20the%20Premium%20Website%20from%20%C2%A3500">Start With Premium →</a></div></div></section>
+
+<div class="contact-box" id="contact"><h2 style="margin-bottom:10px">Contact Evans Web Craft</h2><p style="color:#64748b;margin-bottom:16px">Fast reply on WhatsApp & Instagram</p><a href="https://wa.me/2349012167631">💬 WhatsApp: +234 09012167631</a><a class="insta-pink" href="https://instagram.com/evans_web_design" target="_blank">📸 Instagram: @evans_web_design</a><a href="mailto:evanswrites72@gmail.com">✉️ Email: evanswrites72@gmail.com</a></div>
+<div class="cta"><div><h2>Ready to get your website?</h2><p>Message us today. Free preview before you pay the balance.</p></div><a href="https://wa.me/2349012167631">WhatsApp: +234 09012167631 →</a></div>
+<footer><div><b>Evans Web Craft</b> — We Build Websites That Bring Customers</div><div>IG: <b>@evans_web_design</b> | Email: <b>evanswrites72@gmail.com</b> | Call: <b>+234 09012167631</b></div></footer>
+
+<script>
+const phrases=["We Build Websites That Bring Customers.","We Build Restaurant Websites That Bring Bookings.","We Build Websites That Make Your Phone Ring.","We Build Websites That Bring More Sales.","Your Business. Online. In 3-5 Days."];
+let phraseIndex=0,charIndex=0,isDeleting=false;
+const typedEl=document.getElementById("typed-text");
+function typeEffect(){const current=phrases[phraseIndex];if(!isDeleting){charIndex++;typedEl.textContent=current.substring(0,charIndex);if(charIndex===current.length){isDeleting=true;setTimeout(typeEffect,1800);return;}setTimeout(typeEffect,55);}else{charIndex--;typedEl.textContent=current.substring(0,charIndex);if(charIndex===0){isDeleting=false;phraseIndex=(phraseIndex+1)%phrases.length;}setTimeout(typeEffect,25);}}
+typeEffect();
+</script>
+</body>
+</html>
